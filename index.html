@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCycle - Sustainable Recycling Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'eco-green': '#2e8b57',
+                        'eco-dark-green': '#1e5631',
+                        'eco-light-green': '#a4de9e',
+                        'eco-cream': '#f8f4e9',
+                        'eco-tan': '#d7c9aa',
+                    },
+                    fontFamily: {
+                        heading: ['Montserrat', 'sans-serif'],
+                        body: ['Open Sans', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: url('/EcoCycle/imgs/1.jpg');
+            background-size: cover;
+            background-position: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+            border-radius: 12px;
+        }
+
+
+        .nav-link:hover {
+            color: #2e8b57;
+        }
+
+        .nav-link {
+            position: relative;
+            display: inline-block;
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 2px;
+            background-color: #2e8b57;
+            transition: width 0.3s ease-in-out;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .cta-button {
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .newsletter-input:focus {
+            outline: 2px solid #2e8b57;
+        }
+    </style>
+</head>
+
+<body class="font-body text-gray-800">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-recycle text-3xl text-eco-green mr-2"></i>
+            </div>
+
+            <div class="hidden md:flex space-x-8">
+                <a href="#" class="nav-link font-medium">Home</a>
+                <a href="#" class="nav-link font-medium">About</a>
+                <a href="#" class="nav-link font-medium">Recycling</a>
+                <a href="#" class="nav-link font-medium">Workshops</a>
+                <a href="#" class="nav-link font-medium">Contact</a>
+            </div>
+
+            <button class="md:hidden text-eco-green">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg py-16 md:py-24">
+        <div class="container mx-auto text-left max-w-2xl ml-auto mr-0">
+            <h1 class="font-heading text-2xl md:text-4xl font-bold text-white mb-4">
+                Turning Waste into a Sustainable Future
+            </h1>
+            <div class="text-base md:text-lg text-white mb-8">
+                <p>We recycle paper, plastics, and more to </p>
+                <p>create eco-friendly solutions that protect our </p>
+                <p class="">planet</p>
+            </div>
+
+            <button
+                class="cta-button bg-eco-green hover:bg-eco-dark-green text-white font-bold py-3 px-16 rounded-md text-lg transition duration-300">
+                Stay Tuned
+            </button>
+
+        </div>
+    </section>
+
+
+    <!-- Mission & Vision Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row gap-10">
+                <!-- Mission -->
+                <div class="flex-1 text-center p-8 rounded-lg bg-eco-cream">
+                    <div class="flex justify-center mb-4">
+                        <i class="fas fa-globe-americas text-5xl text-eco-green"></i>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold text-eco-dark-green mb-4">Our Mission</h3>
+                    <p class="text-gray-700">
+                        We recycle paper, and other materials to reduce waste and protect the planet. Our innovative
+                        processes transform what others discard into valuable resources for a greener tomorrow.
+                    </p>
+                </div>
+
+                <!-- Vision -->
+                <div class="flex-1 text-center p-8 rounded-lg bg-eco-cream">
+                    <div class="flex justify-center mb-4">
+                        <img src="/EcoCycle/imgs/32968587_7998785.svg" class="w-20 h-20">
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold text-eco-dark-green mb-4">Our Vision</h3>
+                    <p class="text-gray-700">
+                        A world where sustainability is part of everyday life. We envision communities where zero waste
+                        is the norm and environmental responsibility is second nature to all.
+                    </p>
+                </div>
+
+    </section>
+
+    <!-- Our Journey Section -->
+    <section class="py-16 bg-eco-tan">
+        <div class="container mx-auto px-4">
+            <h2 class="font-heading text-3xl font-bold text-eco-dark-green mb-8 text-center">Our Journey</h2>
+
+            <div class="max-w-4xl mx-auto">
+                <p class="text-gray-800 mb-6">
+                    Founded in 2015, EcoCycle began as a small community initiative with just three employees and a
+                    single recycling truck. What started as a local effort to reduce landfill waste in our neighborhood
+                    quickly grew into a regional movement as more people became aware of the importance of sustainable
+                    waste management.
+                </p>
+                <p class="text-gray-800">
+                    Today, we operate across multiple states with over 200 employees, processing more than 50,000 tons
+                    of recyclable materials annually. Our growth has been fueled by passionate environmentalists,
+                    innovative recycling technologies, and communities committed to making a difference. Every step of
+                    our journey has been guided by our core belief that small actions lead to big changes.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Service 1 -->
+                <div class="service-card bg-eco-cream rounded-lg overflow-hidden">
+                    <h3 class="font-heading text-xl font-bold text-eco-dark-black text-center py-4">Eco-Friendly</h3>
+                    <img src="/EcoCycle/imgs/2.jpeg" class="w-full h-full object-cover">
+
+                    </h3>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-eco-cream rounded-lg overflow-hidden">
+                    <h3 class="font-heading text-xl font-bold text-eco-dark-black text-center py-4">Protection Nature
+                    </h3>
+                    <img src="/EcoCycle/imgs/3.jpg" class="w-full h-full object-cover">
+                    <h3 class="font-heading text-xl font-bold text-eco-dark-black text-center py-4">
+                        Protecting Nature
+                    </h3>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-eco-cream rounded-lg overflow-hidden">
+                    <h3 class="font-heading text-xl font-bold text-eco-dark-black text-center py-4">Community Workshops
+                    </h3>
+                    <img src="/EcoCycle/imgs/4.jpg" class="w-full h-full object-cover">
+                    <h3 class="font-heading text-xl font-bold text-eco-dark-black text-center py-4">
+                        Community Workshops
+                    </h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Newsletter Section -->
+    <section class="py-12">
+        <h2 class="font-heading text-2xl md:text-3xl font-bold mb-6 text-center">
+            Stay Updated !
+        </h2>
+
+        <div
+            class="container mx-auto px-4 flex flex-col md:flex-row items-center md:items-start justify-between max-w-4xl">
+            <!-- النص على الشمال -->
+            <p class="text-gray-700 mb-6 md:mb-0 md:max-w-md text-left">
+                Subscribe to our newsletter and get the latest updates on recycling tips,
+                sustainability news, and our upcoming workshops.
+            </p>
+
+            <!-- الفورم على اليمين ومعاه النص التحذيري -->
+            <div class="flex flex-col items-center md:items-end w-full md:w-auto">
+                <div class="flex gap-2 w-full md:w-auto">
+                    <input type="email" placeholder="Enter your email" class="border rounded px-4 py-2 flex-grow">
+                    <button
+                        class="cta-button bg-eco-green hover:bg-eco-dark-green text-white font-bold py-2 px-3 rounded-md text-base transition duration-300">Subscribe</button>
+
+                </div>
+                <p class="text-sm text-gray-500 mt-2 text-center md:text-right">
+                    By subscribing, you agree to receive updates.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-6 border-t text-sm">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between">
+
+            <!-- الجزء الشمال -->
+            <div class="flex flex-wrap items-center gap-6 text-gray-500">
+                <span>© 2025 EcoCycle. All rights reserved.</span>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <!-- الجزء اليمين -->
+            <div class="flex items-center gap-4 mt-4 md:mt-0">
+                <a href="#"><i class="fab fa-instagram text-xl text-eco-green"></i></a>
+                <a href="#"><i class="fab fa-whatsapp text-xl text-eco-green"></i></a>
+                <a href="#"><i class="fab fa-facebook text-xl text-eco-green"></i></a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        // Mobile menu toggle functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const mobileMenuButton = document.querySelector('button[class*="md:hidden"]');
+            const navLinks = document.querySelector('.hidden.md\\:flex');
+
+            mobileMenuButton.addEventListener('click', function () {
+                navLinks.classList.toggle('hidden');
+                navLinks.classList.toggle('flex');
+                navLinks.classList.toggle('flex-col');
+                navLinks.classList.toggle('absolute');
+                navLinks.classList.toggle('top-16');
+                navLinks.classList.toggle('left-0');
+                navLinks.classList.toggle('right-0');
+                navLinks.classList.toggle('bg-white');
+                navLinks.classList.toggle('p-4');
+                navLinks.classList.toggle('shadow-md');
+                navLinks.classList.toggle('space-y-4');
+                navLinks.classList.toggle('space-x-8');
+            });
+
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+
+</html>
